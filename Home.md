@@ -4,5 +4,5 @@ Brainstorming a Nostr indexing node.
 
 Modern applications may want:
 - More advanced querying than currently supported by Nostr relays
-- More messages at once than one at a time
+- Receiving messages in a batch via API, not one at a time over a websocket
 - Less-intensive cryptographic operations done client-side
