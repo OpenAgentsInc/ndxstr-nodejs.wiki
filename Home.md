@@ -1,0 +1,1 @@
+Brainstorming a Nostr indexing node.
