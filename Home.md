@@ -18,7 +18,12 @@ Modern applications may want:
 
 ## MVP Design
 
+### Stack
+
 - NodeJS
 - TypeScript
 - Postgres?
-- GraphQL?
+- REST API (to start?)
+- GraphQL (eventually?)
+
+
