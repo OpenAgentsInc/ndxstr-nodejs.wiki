@@ -9,7 +9,7 @@ Modern applications may want:
 
 ## Solution
 
-- A server that pulls events from all known relays
+- A server that pulls events from all known relays, storing them forever-ish
 
 ## MVP Design
 
